@@ -9,12 +9,18 @@ https://www.figma.com/design/M4ZFhoyDELbmDPllV75y3u/Ecran-R1-to-R4?node-id=5-5&t
 
 ## Persona
 Prénom : Jean-Luc
-Poste : Informaticien sénior, spécialisé Robotique
-Age : 40 ans
+| Poste : Informaticien sénior, spécialisé Robotique
+| Age : 40 ans
 - Utilise des interfaces quotidiennement de manière intuitive.
 - Ne s'embête pas avec la Documentation expliquant les interfaces.
 - Préfère aller droit au but et sans détours.
 - Philosophie de vie : "moins je clique, mieux je vis"
+
+# Interface R1
+(par Ewan)
+
+# Interface R2
+(par Hugo)
 
 # Interface R3
 ## Parcours Utilisateur — FleetWatch (Supervision AGV — Entrepôt B)
@@ -48,5 +54,15 @@ Selon le diagnostic effectué sur l'onglet **Flotte**, l'utilisateur poursuit so
 - **Vers `Cartographie` :** Pour localiser physiquement les AGV sur le plan de l'Entrepôt B et vérifier d'éventuels blocages de circulation. Peut aussi indiquer le statut des modules.
 - **Vers `Missions` :** Pour réaffecter les tâches d'un AGV, ou consulter les Missions en cours.
 
+# Interface R4
+(par Ewan ou Hugo)
 
-## Critères de succès
+# Critères de succès
+## *Critère 1*
+Chaque bouton ou interaction doit être visible, l'utilisateur sait directement sur quoi il peut cliquer et sur quoi il ne peut pas.
+## *Critère 2* 
+Chaque texte est lisible de près comme de loin, présente et conserve également une cohérence avec ce qu'il indique (Titre, descriptif, bouton, etc.).
+## *Critère 3* 
+Dans le code, il doit y avoir un balisage parfait. Cela permet d'avoir une meilleure navigation pour les utilisateurs présentant des handicapes ou l'absence d'une souris (navigation avec Tabulation facilité).
+## *Critère 4* 
+Les couleurs doivent respecter une cohérence, mais surtout permettre un contraste sur les éléments présentés. Cela permet de conserver la lisibilité de chaque élément affiché, et peut aussi mieux souligner *le critère 1*.
