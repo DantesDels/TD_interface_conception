@@ -1,4 +1,4 @@
-## TD_interface_conception
+## TD_interface_conception - par Hugo | Ewan | Sébastien
 TD en lien avec le cours de conception d'interface.
 
 ## Lien Figma 
